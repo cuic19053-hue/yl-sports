@@ -37,6 +37,7 @@ window.createOrderView=function({read,save,openDialog,button,options,esc,modal,d
       <div class="duo-top">
         <select id="duo-group" aria-label="选择核对组">${options(choices,demo||heat.id)}</select>
         ${lanes?button('duo-reset',drill?'复位演练':'新演练','link','reset'):button('duo-addlane','加验道次','link','bib')}
+        ${button('duo-offset','校准设备','link')}
         ${button('duo-csv','导出对照','link','export')}
       </div>
       ${message?`<p class="duo-done" role="status">${esc(message)}</p>`:''}
@@ -217,6 +218,12 @@ window.createOrderView=function({read,save,openDialog,button,options,esc,modal,d
     if(action==='duo-blank'){
       const label=(heat.synthetic?'合成 · ':'')+fmt(T.context(heat))
       return download('空白终点卡-'+heat.id+'.csv',S.toCSV([['组别','原按次','独立观察道次','未看清填 ?，不要推断号码'],...heat.marks.map(m=>[label,m.n,'',''])]))
+    }
+    if(action==='duo-offset'){
+      const marks=heat.marks.filter(m=>!m.discard)
+      if(!marks.length||marks.length>30)throw Error('请选择含 1 到 30 条有效读数的计时组')
+      return window.ylOpenTrial({manual:marks.map(m=>m.ms).join(','),video:'',delay:0,tol:40},
+        (demo?'合成演练':'计时组')+' · 原按次 '+marks.map(m=>m.n).join('、')+'，跳过划掉项。请填同一轮独立设备的毫秒数，用逗号分隔。暂按无偏移、容差 40 毫秒，请核实。')
     }
     if(action==='duo-csv') return report()
     if(action==='duo-jump'){modal.close();return showRecord(id)}
