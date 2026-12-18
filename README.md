@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:16](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)**　放宽误差，怎么更难认成绩？
+
+[![点击观看 08 训练成绩关联 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)
+
+00:00 核对报号　·　00:29 校准时间　·　00:56 检验误差
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-sports/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **08 · 校准两台计时设备**　打开项目后按 Alt + T。将容差从 120 毫秒降至 40 毫秒，再把外部第二条改成和第一条相同。
 
 合成样例核对　唯一候选从 1 条变为 3 条。同一外部记录不能同时用于两名学员。试算可导出并在本机复算，不改写业务单据。
