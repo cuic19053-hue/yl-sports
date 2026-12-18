@@ -4,13 +4,15 @@
 
 ## 演示视频
 
-**[▶ 观看演示 · 01:16](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)**　放宽误差，怎么更难认成绩？
+**[下载有声 MP4 · 01:16](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)**　放宽误差，怎么更难认成绩？
 
-[![点击观看 08 训练成绩关联 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)
+下方为全长静音演示，点击画面可下载有声版。
+
+[![全长静音演示 · 08 训练成绩关联 的演示视频](media/demo.webp)](https://raw.githubusercontent.com/cuic19053-hue/yl-sports/main/media/demo.mp4)
 
 00:00 核对报号　·　00:29 校准时间　·　00:56 检验误差
 
-1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-sports/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+1080p · 中文合成旁白与字幕 · 合成业务样例　[封面](media/cover.jpg) · [SRT 字幕](media/demo.zh-CN.srt)
 
 ## 动手试算
 
